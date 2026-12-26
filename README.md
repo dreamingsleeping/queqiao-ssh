@@ -18,10 +18,10 @@ Electron、Vue、xterm.js、ssh2 等第三方依赖仍遵循各自的许可证�
 
 ## 下载与使用
 
-在 Releases 下载 `QueQiao SSH-0.1.1-x64-portable.exe`，直接运行即可，无需安装。便携版仍将连接数据保存在 `%APPDATA%\QueQiao SSH`，并不随 exe 一起移动；旧版 Northstar 数据目录可能被原位复用。迁移或备份前请先退出应用并备份完整数据目录。
+在 Releases 下载 `QueQiao.SSH-0.1.1-x64-portable.exe`，直接运行即可，无需安装。GitHub 会将本机构建文件名中的空格转换为点，文件内容保持一致。便携版仍将连接数据保存在 `%APPDATA%\QueQiao SSH`，并不随 exe 一起移动；旧版 Northstar 数据目录可能被原位复用。迁移或备份前请先退出应用并备份完整数据目录。
 
 ```powershell
-Get-FileHash '.\QueQiao SSH-0.1.1-x64-portable.exe' -Algorithm SHA256
+Get-FileHash '.\QueQiao.SSH-0.1.1-x64-portable.exe' -Algorithm SHA256
 ```
 
 ## 已实现能力
