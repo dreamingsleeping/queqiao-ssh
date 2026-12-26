@@ -1,0 +1,22 @@
+appId: com.hopefun.queqiao.ssh
+productName: QueQiao SSH
+electronDist: node_modules/electron/dist
+directories:
+  buildResources: build
+  output: release/${version}
+files:
+  - out/**/*
+  - package.json
+  - LICENSE
+  - THIRD_PARTY_NOTICES.md
+asar: true
+asarUnpack:
+  - node_modules/better-sqlite3/**/*
+win:
+  executableName: queqiao-ssh
+  icon: build/icon.ico
+  target:
+    - target: portable
+      arch: [x64]
+portable:
+  artifactName: ${productName}-${version}-${arch}-portable.${ext}
